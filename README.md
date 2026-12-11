@@ -7,7 +7,6 @@
 
 Building modern, responsive, and scalable web applications.
 
-[![GitHub followers](https://img.shields.io/github/followers/fathuddinzaki?style=for-the-badge&logo=github&label=Followers)](https://github.com/fathuddinzaki)
 
 </div>
 
